@@ -1,0 +1,64 @@
+name: base
+channels:
+  - rapidsai
+  - conda-forge
+
+dependencies:
+  # Core and Mathematics
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - bottleneck
+  - numba
+  
+  # Geospatial and Multidimensional Data
+  - xarray
+  - xbatcher
+  - xarray-spatial
+  - zarr
+  - numcodecs
+  - netcdf4
+  - h5netcdf
+  - cftime
+  - dask
+  - xesmf
+  - geopandas    # Vector data
+  - rasterio     # Rasters/GeoTIFF
+  - rioxarray    # Rasterio-Xarray bridge
+  - cupy-xarray
+
+  # Static Visualization and Cartography
+  - matplotlib
+  - cartopy
+  - seaborn
+
+  # Interactive Visualization (HoloViz)
+  - hvplot
+  - datashader
+  - geoviews
+
+  # Dashboards and Web Apps
+  - streamlit
+  - panel
+  - streamlit-folium
+
+  # ML and Utilities
+  - scikit-learn
+  - pyyaml
+  - tqdm
+  - pooch
+  - rapidsai::rapids>=26.06
+  - cuda-version=13.*
+  - pytorch=*=*cuda*
+  - wandb
+  - lightgbm
+
+  # Jupyter and Utilities
+  - jupyterlab
+  - jupyterlab_execute_time
+  - jupyterlab-lsp
+  - python-lsp-server
+  - jupyterlab-git
+  - jupyterlab_code_formatter
+  - jupyter-resource-usage
